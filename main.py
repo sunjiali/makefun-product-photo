@@ -1,4 +1,4 @@
-"""The product photo prompt formula."""
+"""The product photo prompt formula, template plus one filled example."""
 
 import os
 from pathlib import Path
